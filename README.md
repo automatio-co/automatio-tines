@@ -15,7 +15,7 @@ Fix: stable 2.250.115 or beta 2.264.9 (released 28 December 2026).
 ## Set up
 
 1. Download `exploited-vulnerability-brief.zip` from the [releases](https://github.com/automatio-co/automatio-tines/releases). In Tines 3B, open the chat, add the file and ask for it to be imported as a workflow. With the command line tool: `3b api "/api/v1/workflows/import?space_id=<your space>" --input exploited-vulnerability-brief.zip -H "Content-Type: application/zip"`.
-2. Create an API key at [automatio.ai/integrations](https://automatio.ai/integrations?tab=api-keys) and tick **Agent runs**. A new Automatio account starts with 1,000 free credits, no card needed. Each task uses credits. Prices: [automatio.ai/pricing](https://automatio.ai/pricing).
+2. Create an API key at [automatio.ai/integrations](https://automatio.ai/integrations?tab=api-keys) and tick **Agent runs**. A new Automatio account starts with 1,000 free credits, no card needed. Each task uses credits: in our test 181 for one entry and 234 for five. Prices: [automatio.ai/pricing](https://automatio.ai/pricing).
 3. In Tines, add a connector of the type **API key** for `https://automatio.ai/api/v1/` and connect it to the step **Research with Automatio**.
 4. Write the products you run into `settings.json` of the step **Find new entries**.
 5. Link the step **Write the message** to one that posts to your chat or sends mail, and publish.
